@@ -1,0 +1,11 @@
+{
+  "name": "dapi",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "fire-ice-clears": "node js/fire-ice-clears.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
